@@ -1,0 +1,15 @@
+{
+  "resource_pack_name": "Automated Redstone",
+  "texture_name": "atlas.terrain",
+  "texture_data": {
+    "emomchshkzh_rsp1n": { "textures": "textures/blocks/rsp1n" },
+    "emomchshkzh_rsp1n_z": { "textures": "textures/blocks/rsp1n_z" },
+    "emomchshkzh_lever8_top": { "textures": "textures/blocks/lever8_top" },
+    "emomchshkzh_lever8_bottom": { "textures": "textures/blocks/lever8_bottom" },
+    "emomchshkzh_lever8_front": { "textures": "textures/blocks/lever8_front" },
+    "emomchshkzh_lever8_side": { "textures": "textures/blocks/lever8_side" },
+    "emomchshkzh_lever8_off": { "textures": "textures/blocks/lever8_off" },
+    "emomchshkzh_lever8_on": { "textures": "textures/blocks/lever8_on" },
+    "emomchshkzh_lever8_red": { "textures": "textures/blocks/lever8_red" }
+  }
+}

@@ -1,0 +1,39 @@
+{
+    "format_version": 2,
+    "header": {
+        "description": "Automated Redstone wires port for NetEase Bedrock",
+        "min_engine_version": [
+            1,
+            21,
+            90
+        ],
+        "name": "behavior_pack",
+        "uuid": "1e645fba-b427-4b6f-b141-fcc135d49f57",
+        "version": [
+            1,
+            0,
+            41
+        ]
+    },
+    "modules": [
+        {
+            "type": "data",
+            "uuid": "62bc7dc9-2179-46a3-84b6-b48d6f58f2c5",
+            "version": [
+                1,
+                0,
+                41
+            ]
+        }
+    ],
+    "dependencies": [
+        {
+            "uuid": "d4f0e732-04a2-44fb-bc9f-1b75c0ce247d",
+            "version": [
+            1,
+            0,
+            41
+            ]
+        }
+    ]
+}

@@ -1,0 +1,476 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:block": {
+    "description": {
+      "identifier": "emomchshkzh:solid_redstone_wire",
+      "category": "wires",
+      "states": {
+        "emomchshkzh:power": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "emomchshkzh:connect_north": [
+          0,
+          1
+        ],
+        "emomchshkzh:connect_south": [
+          0,
+          1
+        ],
+        "emomchshkzh:connect_west": [
+          0,
+          1
+        ],
+        "emomchshkzh:connect_east": [
+          0,
+          1
+        ],
+        "emomchshkzh:connect_up": [
+          0,
+          1
+        ],
+        "emomchshkzh:connect_down": [
+          0,
+          1
+        ]
+      }
+    },
+    "components": {
+      "minecraft:geometry": {
+        "identifier": "geometry.emomchshkzh.pipe4",
+        "bone_visibility": {
+          "north": "q.block_state('emomchshkzh:connect_north') == 1",
+          "south": "q.block_state('emomchshkzh:connect_south') == 1",
+          "west": "q.block_state('emomchshkzh:connect_east') == 1",
+          "east": "q.block_state('emomchshkzh:connect_west') == 1",
+          "up": "q.block_state('emomchshkzh:connect_up') == 1",
+          "down": "q.block_state('emomchshkzh:connect_down') == 1"
+        }
+      },
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "emomchshkzh_rsp1n",
+          "render_method": "opaque",
+          "ambient_occlusion": false,
+          "face_dimming": false
+        },
+          "texture": {
+            "texture": "emomchshkzh_rsp1n",
+            "render_method": "opaque",
+            "ambient_occlusion": false,
+            "face_dimming": false
+          },
+          "texture_z": {
+            "texture": "emomchshkzh_rsp1n_z",
+            "render_method": "opaque",
+            "ambient_occlusion": false,
+            "face_dimming": false
+          }
+      },
+      "minecraft:item_visual": {
+        "geometry": {
+          "identifier": "geometry.emomchshkzh.pipe_item4"
+        },
+        "material_instances": {
+          "*": {
+            "texture": "emomchshkzh_rsp1n",
+            "render_method": "opaque"
+          },
+          "texture": {
+            "texture": "emomchshkzh_rsp1n",
+            "render_method": "opaque"
+          }
+        }
+      },
+      "minecraft:selection_box": {
+        "origin": [
+          -2,
+          6,
+          -2
+        ],
+        "size": [
+          4,
+          4,
+          4
+        ]
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 0.1
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 0.2
+      },
+      "minecraft:light_dampening": 0,
+      "minecraft:friction": 0.6,
+      "minecraft:redstone_conductivity": {
+        "redstone_conductor": false,
+        "allows_wire_to_step_down": true
+      },
+      "netease:connection": {
+        "blocks": [
+          "emomchshkzh:solid_redstone_wire",
+          "minecraft:redstone_block",
+          "minecraft:redstone_lamp",
+          "minecraft:lit_redstone_lamp",
+          "minecraft:redstone_torch",
+          "minecraft:unlit_redstone_torch",
+          "minecraft:repeater",
+          "minecraft:comparator",
+          "minecraft:observer",
+          "minecraft:lever"
+        ]
+      },
+      "netease:aabb": {
+        "collision": [
+          {
+            "min": [
+              0.375,
+              0.375,
+              0.375
+            ],
+            "max": [
+              0.625,
+              0.625,
+              0.625
+            ]
+          },
+          {
+            "enable": "query.is_connect(0)",
+            "min": [
+              0.375,
+              0,
+              0.375
+            ],
+            "max": [
+              0.625,
+              0.375,
+              0.625
+            ]
+          },
+          {
+            "enable": "query.is_connect(1)",
+            "min": [
+              0.375,
+              0.625,
+              0.375
+            ],
+            "max": [
+              0.625,
+              1,
+              0.625
+            ]
+          },
+          {
+            "enable": "query.is_connect(2)",
+            "min": [
+              0.375,
+              0.375,
+              0
+            ],
+            "max": [
+              0.625,
+              0.625,
+              0.375
+            ]
+          },
+          {
+            "enable": "query.is_connect(3)",
+            "min": [
+              0.375,
+              0.375,
+              0.625
+            ],
+            "max": [
+              0.625,
+              0.625,
+              1
+            ]
+          },
+          {
+            "enable": "query.is_connect(4)",
+            "min": [
+              0,
+              0.375,
+              0.375
+            ],
+            "max": [
+              0.375,
+              0.625,
+              0.625
+            ]
+          },
+          {
+            "enable": "query.is_connect(5)",
+            "min": [
+              0.625,
+              0.375,
+              0.375
+            ],
+            "max": [
+              1,
+              0.625,
+              0.625
+            ]
+          }
+        ],
+        "clip": [
+          {
+            "min": [
+              0.375,
+              0.375,
+              0.375
+            ],
+            "max": [
+              0.625,
+              0.625,
+              0.625
+            ]
+          },
+          {
+            "enable": "query.is_connect(0)",
+            "min": [
+              0.375,
+              0,
+              0.375
+            ],
+            "max": [
+              0.625,
+              0.375,
+              0.625
+            ]
+          },
+          {
+            "enable": "query.is_connect(1)",
+            "min": [
+              0.375,
+              0.625,
+              0.375
+            ],
+            "max": [
+              0.625,
+              1,
+              0.625
+            ]
+          },
+          {
+            "enable": "query.is_connect(2)",
+            "min": [
+              0.375,
+              0.375,
+              0
+            ],
+            "max": [
+              0.625,
+              0.625,
+              0.375
+            ]
+          },
+          {
+            "enable": "query.is_connect(3)",
+            "min": [
+              0.375,
+              0.375,
+              0.625
+            ],
+            "max": [
+              0.625,
+              0.625,
+              1
+            ]
+          },
+          {
+            "enable": "query.is_connect(4)",
+            "min": [
+              0,
+              0.375,
+              0.375
+            ],
+            "max": [
+              0.375,
+              0.625,
+              0.625
+            ]
+          },
+          {
+            "enable": "query.is_connect(5)",
+            "min": [
+              0.625,
+              0.375,
+              0.375
+            ],
+            "max": [
+              1,
+              0.625,
+              0.625
+            ]
+          }
+        ]
+      },
+      "netease:solid": {
+        "value": false
+      },
+      "minecraft:loot": "loot_tables/blocks/solid_redstone_wire.json",
+      "netease:listen_block_remove": {
+        "value": true
+      },
+      "netease:redstone": {
+        "type": "producer",
+        "strength": 0
+      },
+      "netease:neighborchanged_sendto_script": {
+        "value": true
+      }
+    },
+    "permutations": [
+      {
+        "condition": "q.block_state('emomchshkzh:power') == 1",
+        "components": {
+          "netease:redstone": {
+            "type": "producer",
+            "strength": 1
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('emomchshkzh:power') == 2",
+        "components": {
+          "netease:redstone": {
+            "type": "producer",
+            "strength": 2
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('emomchshkzh:power') == 3",
+        "components": {
+          "netease:redstone": {
+            "type": "producer",
+            "strength": 3
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('emomchshkzh:power') == 4",
+        "components": {
+          "netease:redstone": {
+            "type": "producer",
+            "strength": 4
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('emomchshkzh:power') == 5",
+        "components": {
+          "netease:redstone": {
+            "type": "producer",
+            "strength": 5
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('emomchshkzh:power') == 6",
+        "components": {
+          "netease:redstone": {
+            "type": "producer",
+            "strength": 6
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('emomchshkzh:power') == 7",
+        "components": {
+          "netease:redstone": {
+            "type": "producer",
+            "strength": 7
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('emomchshkzh:power') == 8",
+        "components": {
+          "netease:redstone": {
+            "type": "producer",
+            "strength": 8
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('emomchshkzh:power') == 9",
+        "components": {
+          "netease:redstone": {
+            "type": "producer",
+            "strength": 9
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('emomchshkzh:power') == 10",
+        "components": {
+          "netease:redstone": {
+            "type": "producer",
+            "strength": 10
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('emomchshkzh:power') == 11",
+        "components": {
+          "netease:redstone": {
+            "type": "producer",
+            "strength": 11
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('emomchshkzh:power') == 12",
+        "components": {
+          "netease:redstone": {
+            "type": "producer",
+            "strength": 12
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('emomchshkzh:power') == 13",
+        "components": {
+          "netease:redstone": {
+            "type": "producer",
+            "strength": 13
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('emomchshkzh:power') == 14",
+        "components": {
+          "netease:redstone": {
+            "type": "producer",
+            "strength": 14
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('emomchshkzh:power') == 15",
+        "components": {
+          "netease:redstone": {
+            "type": "producer",
+            "strength": 15
+          }
+        }
+      }
+    ]
+  }
+}

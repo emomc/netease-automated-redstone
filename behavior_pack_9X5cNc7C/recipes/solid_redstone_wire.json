@@ -1,0 +1,14 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": { "identifier": "emomchshkzh:solid_redstone_wire" },
+    "tags": ["crafting_table"],
+    "unlock": [{ "item": "minecraft:redstone" }, { "item": "minecraft:iron_ingot" }],
+    "pattern": [" I ", "IRI", " I "],
+    "key": {
+      "I": { "item": "minecraft:iron_ingot" },
+      "R": { "item": "minecraft:redstone" }
+    },
+    "result": { "item": "emomchshkzh:solid_redstone_wire", "count": 8 }
+  }
+}

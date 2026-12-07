@@ -1,0 +1,5 @@
+itemGroup.emomchshkzh.wires=Automated Redstone
+itemCategory.name.wires=Automated Redstone Wires
+itemGroup.name.wires=Redstone Wires
+tile.emomchshkzh:solid_redstone_wire.name=Solid Redstone Wire
+tile.emomchshkzh:eight_bit_lever.name=8-bit Lever

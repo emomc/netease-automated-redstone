@@ -1,0 +1,5 @@
+itemGroup.emomchshkzh.wires=自动化红石
+itemCategory.name.wires=红石电缆
+itemGroup.name.wires=红石电缆
+tile.emomchshkzh:solid_redstone_wire.name=固态红石线
+tile.emomchshkzh:eight_bit_lever.name=8位拉杆

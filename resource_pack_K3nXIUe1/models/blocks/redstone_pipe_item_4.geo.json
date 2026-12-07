@@ -1,0 +1,35 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.emomchshkzh.pipe_item4",
+        "texture_width": 16,
+        "texture_height": 16,
+        "visible_bounds_width": 1.25,
+        "visible_bounds_height": 1.25,
+        "visible_bounds_offset": [0, 0.5, 0]
+      },
+      "bones": [
+        {
+          "name": "item",
+          "pivot": [0, 8, 0],
+          "cubes": [
+            {
+              "origin": [-2, 6, -8],
+              "size": [4, 4, 16],
+              "uv": {
+                "down": { "uv": [0, 6], "uv_size": [16, 4], "material_instance": "texture" },
+                "up": { "uv": [0, 6], "uv_size": [16, 4], "material_instance": "texture" },
+                "north": { "uv": [6, 6], "uv_size": [4, 4], "material_instance": "texture" },
+                "south": { "uv": [6, 6], "uv_size": [4, 4], "material_instance": "texture" },
+                "west": { "uv": [0, 6], "uv_size": [16, 4], "material_instance": "texture" },
+                "east": { "uv": [0, 6], "uv_size": [16, 4], "material_instance": "texture" }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "groups": [
+    {
+      "group_name": "itemGroup.name.wires",
+      "icon": "emomchshkzh:solid_redstone_wire",
+      "list": [
+        "emomchshkzh:solid_redstone_wire",
+        "emomchshkzh:eight_bit_lever"
+      ]
+    }
+  ]
+}

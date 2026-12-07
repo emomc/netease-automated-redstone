@@ -1,0 +1,10 @@
+{
+  "category": [
+    {
+      "name": "wires",
+      "labelText": "itemCategory.name.wires",
+      "icon": "textures/ui/wires_tab",
+      "sort_by_identifier": false
+    }
+  ]
+}

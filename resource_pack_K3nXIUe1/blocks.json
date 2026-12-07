@@ -1,0 +1,13 @@
+{
+  "format_version": "1.21.40",
+  "emomchshkzh:solid_redstone_wire": {
+    "sound": "metal",
+    "textures": "emomchshkzh_rsp1n",
+    "carried_textures": "emomchshkzh_rsp1n"
+  },
+  "emomchshkzh:eight_bit_lever": {
+    "sound": "stone",
+    "textures": "emomchshkzh_lever8_side",
+    "carried_textures": "emomchshkzh_lever8_side"
+  }
+}

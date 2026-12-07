@@ -1,0 +1,94 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:block": {
+    "description": {
+      "identifier": "emomchshkzh:eight_bit_lever",
+      "category": "redstone",
+      "states": {
+        "emomchshkzh:bit0": [0, 1],
+        "emomchshkzh:bit1": [0, 1],
+        "emomchshkzh:bit2": [0, 1],
+        "emomchshkzh:bit3": [0, 1],
+        "emomchshkzh:bit4": [0, 1],
+        "emomchshkzh:bit5": [0, 1],
+        "emomchshkzh:bit6": [0, 1],
+        "emomchshkzh:bit7": [0, 1]
+      }
+    },
+    "components": {
+      "minecraft:geometry": {
+        "identifier": "geometry.emomchshkzh.eight_bit_lever",
+        "bone_visibility": {
+          "base": "1",
+          "bit0_off": "q.block_state('emomchshkzh:bit0') == 0",
+          "bit0_on": "q.block_state('emomchshkzh:bit0') == 1",
+          "bit1_off": "q.block_state('emomchshkzh:bit1') == 0",
+          "bit1_on": "q.block_state('emomchshkzh:bit1') == 1",
+          "bit2_off": "q.block_state('emomchshkzh:bit2') == 0",
+          "bit2_on": "q.block_state('emomchshkzh:bit2') == 1",
+          "bit3_off": "q.block_state('emomchshkzh:bit3') == 0",
+          "bit3_on": "q.block_state('emomchshkzh:bit3') == 1",
+          "bit4_off": "q.block_state('emomchshkzh:bit4') == 0",
+          "bit4_on": "q.block_state('emomchshkzh:bit4') == 1",
+          "bit5_off": "q.block_state('emomchshkzh:bit5') == 0",
+          "bit5_on": "q.block_state('emomchshkzh:bit5') == 1",
+          "bit6_off": "q.block_state('emomchshkzh:bit6') == 0",
+          "bit6_on": "q.block_state('emomchshkzh:bit6') == 1",
+          "bit7_off": "q.block_state('emomchshkzh:bit7') == 0",
+          "bit7_on": "q.block_state('emomchshkzh:bit7') == 1",
+          "back_bit0_off": "q.block_state('emomchshkzh:bit0') == 0",
+          "back_bit0_on": "q.block_state('emomchshkzh:bit0') == 1",
+          "back_bit1_off": "q.block_state('emomchshkzh:bit1') == 0",
+          "back_bit1_on": "q.block_state('emomchshkzh:bit1') == 1",
+          "back_bit2_off": "q.block_state('emomchshkzh:bit2') == 0",
+          "back_bit2_on": "q.block_state('emomchshkzh:bit2') == 1",
+          "back_bit3_off": "q.block_state('emomchshkzh:bit3') == 0",
+          "back_bit3_on": "q.block_state('emomchshkzh:bit3') == 1",
+          "back_bit4_off": "q.block_state('emomchshkzh:bit4') == 0",
+          "back_bit4_on": "q.block_state('emomchshkzh:bit4') == 1",
+          "back_bit5_off": "q.block_state('emomchshkzh:bit5') == 0",
+          "back_bit5_on": "q.block_state('emomchshkzh:bit5') == 1",
+          "back_bit6_off": "q.block_state('emomchshkzh:bit6') == 0",
+          "back_bit6_on": "q.block_state('emomchshkzh:bit6') == 1",
+          "back_bit7_off": "q.block_state('emomchshkzh:bit7') == 0",
+          "back_bit7_on": "q.block_state('emomchshkzh:bit7') == 1"
+        }
+      },
+      "minecraft:material_instances": {
+        "*": {"texture": "emomchshkzh_lever8_side", "render_method": "opaque", "ambient_occlusion": false, "face_dimming": false},
+        "top": {"texture": "emomchshkzh_lever8_top", "render_method": "opaque", "ambient_occlusion": false, "face_dimming": false},
+        "bottom": {"texture": "emomchshkzh_lever8_bottom", "render_method": "opaque", "ambient_occlusion": false, "face_dimming": false},
+        "front": {"texture": "emomchshkzh_lever8_front", "render_method": "opaque", "ambient_occlusion": false, "face_dimming": false},
+        "side": {"texture": "emomchshkzh_lever8_side", "render_method": "opaque", "ambient_occlusion": false, "face_dimming": false},
+          "red": {"texture": "emomchshkzh_lever8_red", "render_method": "opaque", "ambient_occlusion": false, "face_dimming": false}
+      },
+      "minecraft:item_visual": {
+        "geometry": {
+          "identifier": "geometry.emomchshkzh.eight_bit_lever"
+        },
+        "material_instances": {
+          "*": {"texture": "emomchshkzh_lever8_side", "render_method": "opaque"}
+        }
+      },
+      "minecraft:selection_box": {
+        "origin": [-8, 0, -8],
+        "size": [16, 16, 16]
+      },
+      "minecraft:collision_box": {
+        "origin": [-8, 0, -8],
+        "size": [16, 16, 16]
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 0.5
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 1.0
+      },
+      "minecraft:light_dampening": 0,
+      "netease:solid": {
+        "value": true
+      },
+      "minecraft:loot": "loot_tables/blocks/eight_bit_lever.json"
+    }
+  }
+}
